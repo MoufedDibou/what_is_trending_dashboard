@@ -1,0 +1,5 @@
+allowBuilds:
+  vue-demi: true
+permissions:
+  '@tanstack/vue-table':
+    skills: false
