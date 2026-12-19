@@ -1,0 +1,35 @@
+{
+  "auth": {
+    "title": "لوحة التحكم",
+    "subtitle": "تسجيل الدخول إلى what_is_trending",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "login": "تسجيل الدخول",
+    "loggingIn": "جارٍ تسجيل الدخول…",
+    "logout": "تسجيل الخروج",
+    "invalid": "البريد الإلكتروني أو كلمة المرور غير صحيحة"
+  },
+  "nav": {
+    "dashboard": "الرئيسية",
+    "countries": "الدول",
+    "governorates": "المحافظات",
+    "cities": "المدن",
+    "villages": "القرى",
+    "categories": "التبويبات",
+    "attractions": "المنتجات والمعالم",
+    "users": "المستخدمون"
+  },
+  "common": {
+    "search": "بحث…",
+    "create": "إضافة",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "confirm": "تأكيد",
+    "loading": "جارٍ التحميل…",
+    "noData": "لا توجد بيانات",
+    "actions": "الإجراءات",
+    "deleteConfirm": "هل أنت متأكد من الحذف؟ لا يمكن التراجع."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "auth": {
+    "title": "Dashboard",
+    "subtitle": "Sign in to what_is_trending",
+    "email": "Email",
+    "password": "Password",
+    "login": "Sign in",
+    "loggingIn": "Signing in…",
+    "logout": "Sign out",
+    "invalid": "Invalid email or password"
+  },
+  "nav": {
+    "dashboard": "Overview",
+    "countries": "Countries",
+    "governorates": "Governorates",
+    "cities": "Cities",
+    "villages": "Villages",
+    "categories": "Categories",
+    "attractions": "Attractions",
+    "users": "Users"
+  },
+  "common": {
+    "search": "Search…",
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save",
+    "confirm": "Confirm",
+    "loading": "Loading…",
+    "noData": "No data",
+    "actions": "Actions",
+    "deleteConfirm": "Are you sure? This action cannot be undone."
+  }
+}
