@@ -1,4 +1,3 @@
-// src/lib/api.ts
 import axios, { AxiosError } from 'axios'
 import { useAuthStore } from '@/stores/auth'
 import router from '@/router'
