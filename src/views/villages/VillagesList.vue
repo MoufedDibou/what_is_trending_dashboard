@@ -27,7 +27,7 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 
 const params = ref({ page: 1, per_page: 15, search: '' })
 const { data, isLoading } = useResourceList('villages', params)
@@ -208,7 +208,7 @@ const columns = computed(() => [
             </SelectTrigger>
             <SelectContent>
               <SelectItem v-for="c in cities" :key="c.id" :value="c.id">
-                {{ c.name }}
+                {{ locale === 'ar' ? c.name_ar : c.name_en }}
               </SelectItem>
             </SelectContent>
           </Select>

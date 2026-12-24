@@ -28,7 +28,7 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 
 // --- List ---
 const params = ref({ page: 1, per_page: 15, search: '' })
@@ -219,7 +219,7 @@ const columns = computed(() => [
         </DialogTitle>
       </DialogHeader>
 
-      <div class="grid gap-4 py-2 max-h-[70vh] overflow-y-auto pe-1">
+      <div class="grey gap-4 py-2 max-h-[70vh] overflow-y-auto pe-1">
         <div class="grid gap-2">
           <Label>{{ t('nav.governorates') }}</Label>
           <Select v-model="form.governorate_id">
@@ -228,7 +228,7 @@ const columns = computed(() => [
             </SelectTrigger>
             <SelectContent>
               <SelectItem v-for="g in governorates" :key="g.id" :value="g.id">
-                {{ g.name }}
+                {{ locale === 'ar' ? g.name_ar : g.name_en }}
               </SelectItem>
             </SelectContent>
           </Select>

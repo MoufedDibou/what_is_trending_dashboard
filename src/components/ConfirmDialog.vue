@@ -32,7 +32,7 @@ const { t } = useI18n()
         <Button variant="outline" @click="emit('update:open', false)">
           {{ t('common.cancel') }}
         </Button>
-        <Button variant="destructive" :disabled="loading" @click="emit('confirm')">
+        <Button variant="outline" :disabled="loading" @click="emit('confirm')">
           <Loader2 v-if="loading" class="size-4 me-1.5 animate-spin" />
           {{ t('common.delete') }}
         </Button>
