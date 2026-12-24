@@ -74,9 +74,9 @@ function openEdit(row: any) {
   editingId.value = row.id
   Object.assign(form, {
     country_id: row.country?.id ?? row.country_id,
-    name_ar: row.name ?? '',
+    name_ar: row.name_ar ?? row.name ?? '',
     name_en: row.name_en ?? '',
-    description_ar: row.description ?? '',
+    description_ar: row.description_ar ?? row.description ?? '',
     description_en: row.description_en ?? '',
     is_active: row.is_active ?? true,
   })

@@ -33,5 +33,23 @@
     "deleteConfirm": "هل أنت متأكد من الحذف؟ لا يمكن التراجع.",
     "back": "السابق",
     "next": "التالي"
+  },
+  "form": {
+    "name_ar": "الاسم (عربي)",
+    "name_en": "Name (English)",
+    "description_ar": "الوصف (عربي)",
+    "description_en": "Description (English)",
+    "status": "الحالة",
+    "active": "نشط",
+    "inactive": "معطل",
+    "sort_order": "الترتيب",
+    "slug": "المعرّف (Slug)",
+    "slug_hint": "اتركه فارغاً لتوليده تلقائياً",
+    "icon": "الأيقونة",
+    "latitude": "خط العرض",
+    "longitude": "خط الطول",
+    "select_governorate": "اختر المحافظة",
+    "select_city": "اختر المدينة",
+    "select_icon": "اختر أيقونة"
   }
 }

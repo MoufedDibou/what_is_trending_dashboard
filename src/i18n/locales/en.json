@@ -33,5 +33,23 @@
     "deleteConfirm": "Are you sure? This action cannot be undone.",
     "back": "Previous",
     "next": "Next"
+  },
+  "form": {
+    "name_ar": "Name (Arabic)",
+    "name_en": "Name (English)",
+    "description_ar": "Description (Arabic)",
+    "description_en": "Description (English)",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "sort_order": "Sort order",
+    "slug": "Slug",
+    "slug_hint": "Leave empty to auto-generate",
+    "icon": "Icon",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "select_governorate": "Select governorate",
+    "select_city": "Select city",
+    "select_icon": "Select icon"
   }
 }
