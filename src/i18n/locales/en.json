@@ -30,6 +30,8 @@
     "loading": "Loading…",
     "noData": "No data",
     "actions": "Actions",
-    "deleteConfirm": "Are you sure? This action cannot be undone."
+    "deleteConfirm": "Are you sure? This action cannot be undone.",
+    "back": "Previous",
+    "next": "Next"
   }
 }

@@ -143,10 +143,7 @@ const columns = computed(() => [
     :per-page="params.per_page"
     can-create
     @update:page="params.page = $event"
-    @update:search="
-      params.search = $event
-      params.page = 1
-    "
+    @update:search="((params.search = $event), (params.page = 1))"
     @create="openCreate"
   >
     <template #cell-name="{ row }">
