@@ -50,6 +50,9 @@
     "longitude": "Longitude",
     "select_governorate": "Select governorate",
     "select_city": "Select city",
-    "select_icon": "Select icon"
+    "select_icon": "Select icon",
+    "images": "Images",
+    "published": "Published",
+    "draft": "Draft"
   }
 }

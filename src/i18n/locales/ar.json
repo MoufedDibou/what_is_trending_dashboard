@@ -50,6 +50,9 @@
     "longitude": "خط الطول",
     "select_governorate": "اختر المحافظة",
     "select_city": "اختر المدينة",
-    "select_icon": "اختر أيقونة"
+    "select_icon": "اختر أيقونة",
+    "images": "الصور",
+    "published": "منشور",
+    "draft": "مسودة"
   }
 }

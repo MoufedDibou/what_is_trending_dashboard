@@ -171,6 +171,7 @@ const columns = computed(() => [
     :total="data?.meta?.total ?? 0"
     :page="params.page"
     :per-page="params.per_page"
+    :searchable="true"
     can-create
     @update:page="params.page = $event"
     @update:search="((params.search = $event), (params.page = 1))"

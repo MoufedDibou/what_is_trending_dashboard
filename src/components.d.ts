@@ -99,6 +99,7 @@ declare module 'vue' {
     TableRow: typeof import('./components/ui/table/TableRow.vue')['default']
     Textarea: typeof import('./components/ui/textarea/Textarea.vue')['default']
     TheWelcome: typeof import('./components/TheWelcome.vue')['default']
+    UploadZone: typeof import('./components/UploadZone.vue')['default']
     WelcomeItem: typeof import('./components/WelcomeItem.vue')['default']
   }
 }
@@ -192,5 +193,6 @@ declare global {
   const TableRow: typeof import('./components/ui/table/TableRow.vue')['default']
   const Textarea: typeof import('./components/ui/textarea/Textarea.vue')['default']
   const TheWelcome: typeof import('./components/TheWelcome.vue')['default']
+  const UploadZone: typeof import('./components/UploadZone.vue')['default']
   const WelcomeItem: typeof import('./components/WelcomeItem.vue')['default']
 }

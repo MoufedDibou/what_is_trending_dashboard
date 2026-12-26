@@ -160,6 +160,7 @@ const columns = computed(() => [
     :loading="isLoading"
     :total="data?.meta?.total ?? 0"
     :page="params.page"
+    :searchable="true"
     :per-page="params.per_page"
     can-create
     @update:page="params.page = $event"
